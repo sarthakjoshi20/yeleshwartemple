@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>श्री येळेश्वर देवस्थान | येळी, अहिल्यानगर</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1A5F7A;
+            --primary-dark: #144D63;
+            --primary-light: #2D829F;
+            --accent: #FFA500;
+            --accent-light: #FFB733;
+            --light: #F8F9FA;
+            --light-gray: #E9ECEF;
+            --dark: #212529;
+            --text: #343A40;
+            --text-light: #6C757D;
+            --white: #FFFFFF;
+            --success: #28A745;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            --radius: 6px;
+            --radius-lg: 10px;
+            --transition: all 0.2s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--light);
+        }
+        
+        .marathi {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+        }
+        
+        .sanskrit {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            font-style: italic;
+            color: var(--primary);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .section {
+            padding: 60px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .section-title h2 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent);
+        }
+        
+        .section-title p {
+            color: var(--text-light);
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            border-radius: var(--radius);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            border: none;
+            cursor: pointer;
+            text-align: center;
+        }
+        
+        .btn-primary {
+            background-color: var(--accent);
+            color: var(--dark);
+        }
+        
+        .btn-secondary {
+            background-color: transparent;
+            border: 1px solid var(--white);
+            color: var(--white);
+        }
+        
+        .btn-success {
+            background-color: var(--success);
+            color: var(--white);
+        }
+        
+        .card {
+            background-color: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 25px;
+            box-shadow: var(--shadow);
+            height: 100%;
+        }
+        
+        .card-icon {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        /* Header */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .logo-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.5rem;
+            border: 2px solid var(--accent);
+        }
+        
+        .logo-text h1 {
+            font-size: 1.2rem;
+            color: var(--primary);
+            line-height: 1.2;
+        }
+        
+        .logo-text p {
+            font-size: 0.75rem;
+            color: var(--text-light);
+            letter-spacing: 0.3px;
+        }
+        
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            margin-right: 30px;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            font-size: 0.95rem;
+            padding: 5px 0;
+        }
+        
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.3rem;
+            color: var(--primary);
+            cursor: pointer;
+            padding: 5px;
+            margin-right: 20px;
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding-top: 120px;
+            padding-bottom: 80px;
+            background: linear-gradient(rgba(26, 95, 122, 0.9), rgba(26, 95, 122, 0.8)), url('https://wallpapercave.com/wp/wp4846602.jpg');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            text-align: center;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        /* Notice Bar */
+        .notice-bar {
+            background-color: var(--primary-light);
+            color: var(--white);
+            margin-top: 66px;
+            padding: 10px 0;
+            text-align: center;
+        }
+        
+        .notice-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+        
+        .notice-icon {
+            font-size: 1.1rem;
+        }
+        
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+        
+        .about-image {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            height: 350px;
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .about-text h3 {
+            font-size: 1.6rem;
+            color: var(--dark);
+            margin-bottom: 15px;
+        }
+        
+        .about-text p {
+            margin-bottom: 15px;
+            color: var(--text-light);
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .feature {
+            text-align: center;
+            padding: 20px 12px;
+            border-radius: var(--radius);
+            background-color: var(--light-gray);
+        }
+        
+        .feature i {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+        
+        /* Aarti Section */
+        .aarti {
+            background-color: var(--light-gray);
+        }
+        
+        .aarti-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+        
+        .aarti-card {
+            text-align: center;
+            padding: 30px 20px;
+        }
+        
+        .aarti-card h3 {
+            color: var(--primary);
+            margin-bottom: 12px;
+            font-size: 1.2rem;
+        }
+        
+        .aarti-time {
+            font-size: 1.8rem;
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        
+        .aarti-desc {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+        
+        /* History Section */
+        .timeline {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .timeline:before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background-color: var(--primary);
+            transform: translateX(-50%);
+        }
+        
+        .timeline-item {
+            display: flex;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        .timeline-item:nth-child(odd) {
+            flex-direction: row-reverse;
+        }
+        
+        .timeline-content {
+            background-color: var(--white);
+            padding: 25px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow);
+            width: calc(50% - 40px);
+            position: relative;
+        }
+        
+        .timeline-year {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            z-index: 1;
+        }
+        
+        .timeline-item:nth-child(even) .timeline-year {
+            right: -60px;
+        }
+        
+        .timeline-item:nth-child(odd) .timeline-year {
+            left: -60px;
+        }
+        
+        /* Gallery */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        
+        .gallery-item {
+            border-radius: var(--radius);
+            overflow: hidden;
+            position: relative;
+            height: 220px;
+            box-shadow: var(--shadow);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+            color: var(--white);
+            padding: 15px;
+        }
+        
+        /* Facilities */
+        .facilities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        
+        /* Contact */
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: start;
+        }
+        
+        .contact-info h3 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-size: 1.6rem;
+        }
+        
+        .contact-detail {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        
+        .contact-icon {
+            background-color: rgba(26, 95, 122, 0.1);
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+        
+        .contact-text h4 {
+            margin-bottom: 5px;
+            color: var(--dark);
+            font-size: 1rem;
+        }
+        
+        .contact-text p {
+            color: var(--text-light);
+            line-height: 1.5;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 12px;
+            margin-top: 15px;
+        }
+        
+        .social-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 38px;
+            height: 38px;
+            background-color: rgba(26, 95, 122, 0.1);
+            border-radius: 50%;
+            color: var(--primary);
+            font-size: 1rem;
+            text-decoration: none;
+        }
+        
+        .map-container {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            height: 350px;
+        }
+        
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        /* Footer */
+        .footer {
+            background-color: var(--dark);
+            color: var(--white);
+            padding: 25px 0;
+        }
+        
+        .copyright {
+            text-align: center;
+            color: #ADB5BD;
+            font-size: 0.85rem;
+        }
+        
+        /* Mathadhipati Section */
+        .mathadhipati-section {
+            background-color: var(--light-gray);
+        }
+        
+        .mathadhipati-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 40px;
+            align-items: start;
+            margin-bottom: 50px;
+        }
+        
+        .mathadhipati-image {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            height: 536px;
+        }
+        
+        .mathadhipati-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .mathadhipati-badge {
+            position: absolute;
+            bottom: 15px;
+            left: 0;
+            right: 0;
+            text-align: center;
+        }
+        
+        .mathadhipati-badge span {
+            background-color: rgba(0, 0, 0, 0.7);
+            color: var(--white);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+        
+        .mathadhipati-details h3 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+        
+        .mathadhipati-details .sanskrit {
+            font-size: 1rem;
+            margin-bottom: 25px;
+            display: block;
+        }
+        
+        .bio-card {
+            background-color: var(--white);
+            border-radius: var(--radius);
+            padding: 20px;
+            box-shadow: var(--shadow);
+            margin-bottom: 25px;
+        }
+        
+        .bio-item {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .bio-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        
+        .bio-icon {
+            width: 45px;
+            height: 45px;
+            background-color: rgba(26, 95, 122, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        
+        .bio-text h4 {
+            color: var(--dark);
+            margin-bottom: 5px;
+            font-size: 1rem;
+        }
+        
+        .bio-text p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+        
+        .teachings {
+            background-color: rgba(255, 165, 0, 0.1);
+            padding: 20px;
+            border-radius: var(--radius);
+            margin-bottom: 25px;
+            border-left: 3px solid var(--accent);
+        }
+        
+        .teachings h4 {
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+        
+        blockquote {
+            font-style: italic;
+            color: var(--text);
+            line-height: 1.6;
+            font-size: 1rem;
+            position: relative;
+            padding-left: 15px;
+        }
+        
+        blockquote:before {
+            content: '"';
+            font-size: 2.5rem;
+            color: var(--accent);
+            position: absolute;
+            left: 0;
+            top: -10px;
+            opacity: 0.3;
+        }
+        
+        .contact-info-card {
+            background-color: var(--white);
+            padding: 20px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+        
+        .contact-info-card h4 {
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+        
+        .contact-info-card p {
+            margin-bottom: 8px;
+            color: var(--text);
+        }
+        
+        .message-section {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .message-card {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 25px;
+            border-radius: var(--radius-lg);
+            text-align: center;
+            position: relative;
+        }
+        
+        .message-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(to right, var(--accent), var(--accent-light));
+        }
+        
+        .message-icon {
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: 15px;
+            opacity: 0.7;
+        }
+        
+        .message-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+            color: var(--white);
+        }
+        
+        .message-card p {
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            opacity: 0.9;
+        }
+        
+        .signature {
+            font-style: italic;
+            font-size: 1.1rem;
+            color: var(--accent);
+            margin-top: 15px;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .section {
+                padding: 50px 0;
+            }
+            
+            .about-content {
+                gap: 40px;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .hero {
+                padding-top: 110px;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .about-image {
+                height: 300px;
+            }
+            
+            .features {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .timeline:before {
+                left: 30px;
+            }
+            
+            .timeline-item {
+                flex-direction: row !important;
+            }
+            
+            .timeline-content {
+                width: calc(100% - 70px);
+                margin-left: 70px;
+            }
+            
+            .timeline-year {
+                left: 0 !important;
+                right: auto !important;
+            }
+            
+            .mathadhipati-content {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+            
+            .mathadhipati-image {
+                height: 350px;
+                max-width: 500px;
+                margin: 0 auto;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .mobile-toggle {
+                display: block;
+            }
+            
+            .nav {
+                position: fixed;
+                top: 65px;
+                left: 0;
+                width: 100%;
+                background-color: var(--white);
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 20px;
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+                transform: translateY(-100%);
+                opacity: 0;
+                visibility: hidden;
+                transition: var(--transition);
+                z-index: 999;
+            }
+            
+            .nav.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+            
+            .nav-links {
+                flex-direction: column;
+                gap: 0;
+                width: 100%;
+            }
+            
+            .nav-links li {
+                width: 100%;
+                border-bottom: 1px solid #EEE;
+            }
+            
+            .nav-links li:last-child {
+                border-bottom: none;
+            }
+            
+            .nav-links a {
+                display: block;
+                padding: 12px 0;
+                font-size: 1rem;
+            }
+            
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .hero p {
+                font-size: 0.95rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+                gap: 12px;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 280px;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .features {
+                grid-template-columns: 1fr;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            }
+            
+            .mathadhipati-section {
+                padding: 50px 0;
+            }
+            
+            .mathadhipati-image {
+                height: 300px;
+            }
+            
+            .bio-item {
+                flex-direction: column;
+                text-align: center;
+                gap: 12px;
+            }
+            
+            .bio-icon {
+                margin: 0 auto;
+            }
+            
+            .message-card {
+                padding: 20px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero {
+                padding-top: 100px;
+                padding-bottom: 60px;
+            }
+            
+            .hero h1 {
+                font-size: 1.6rem;
+            }
+            
+            .hero p {
+                font-size: 0.9rem;
+            }
+            
+            .section {
+                padding: 40px 0;
+            }
+            
+            .section-title h2 {
+                font-size: 1.6rem;
+            }
+            
+            .section-title p {
+                font-size: 0.9rem;
+            }
+            
+            .card {
+                padding: 20px 15px;
+            }
+            
+            .timeline-content {
+                padding: 20px 15px;
+                margin-left: 90px;
+                width: calc(100% - 60px);
+            }
+            
+            .timeline-year {
+                padding: 6px 12px;
+                font-size: 0.8rem;
+            }
+            
+            .mathadhipati-image {
+                height: 250px;
+            }
+            
+            .mathadhipati-details h3 {
+                font-size: 1.6rem;
+            }
+            
+            .bio-card {
+                padding: 15px;
+            }
+            
+            .teachings, .contact-info-card {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-om"></i>
+                </div>
+                <div class="logo-text">
+                    <h1 class="marathi">श्री येळेश्वर देवस्थान</h1>
+                    <p class="marathi">येळी, अहिल्यानगर</p>
+                </div>
+            </div>
+            
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav class="nav" id="nav">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="marathi">मुख्यपृष्ठ</a></li>
+                    <li><a href="history.html" class="marathi">इतिहास</a></li>
+                    <li><a href="photo.html" class="marathi">फोटो गॅलरी</a></li>
+                    <li><a href="kirtal.html" class="marathi">कीर्तन</a></li>
+                    <li><a href="contact.html" class="marathi">संपर्क</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Notice Bar -->
+    <div class="notice-bar">
+        <div class="container notice-content">
+            <div class="notice-icon">
+                <i class="fas fa-bullhorn"></i>
+            </div>
+            <marquee class="marathi">मंदिर परिसरात स्वच्छता व पावित्र्य राखण्यासाठी मंदिर प्रशासनाला सहकार्य करा. ||  मंदिर परिसरात प्लास्टिक वापराला बंदी आहे.</marquee>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <h1 class="marathi">श्री येळेश्वर देवस्थान</h1>
+            <p class="marathi">येळी, अहिल्यानगर - प्राचीन शिव मंदिर, भक्तांच्या श्रद्धेचे केंद्र आणि आध्यात्मिक शांतीचे स्थान</p>
+            <div class="hero-buttons">
+                <a href="contact.html" class="btn btn-primary marathi">आमच्याशी संपर्क साधा</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="marathi">देवस्थान परिचय</h2>
+                <p class="marathi">श्री येळेश्वर देवस्थानाचा गौरवशाली इतिहास आणि आध्यात्मिक महत्व</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="x7.jpg" alt="येळेश्वर देवस्थान">
+                </div>
+                <div class="about-text">
+                    <h3 class="marathi">येळेश्वराची पौराणिक कथा</h3>
+                    <p class="marathi">श्री येळेश्वर देवस्थान हे अहिल्यानगर परिसरातील एक प्राचीन आणि पवित्र शिव मंदिर आहे. पौराणिक कथेनुसार, अनेक वर्षांपूर्वी एका तपस्वी ऋषींनी येळूच्या बेटात शिवलिंग स्थापन केले.</p>
+                    <p class="marathi">'येळी' या नावाचा संबंध स्थानिक भौगोलिक वैशिष्ट्यांशी जोडला जातो. मंदिराची स्थापना अनेक शतके पूर्वी झाली असून, येथील शिवलिंग स्वयंभू मानले जाते.</p>
+                    <p class="sanskrit">ॐ नमः शिवाय</p>
+                    
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-history"></i>
+                            <h4 class="marathi">प्राचीन इतिहास</h4>
+                            <p class="marathi">५००+ वर्षांचा इतिहास</p>
+                        </div>
+                        
+                        <div class="feature">
+                            <i class="fas fa-archway"></i>
+                            <h4 class="marathi">वास्तुशास्त्र</h4>
+                            <p class="marathi">हेमाडपंती वास्तुकला</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aarti Timings -->
+    <section class="section aarti" id="aarti">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="marathi">दर्शन वेळ</h2>
+            </div>
+            
+            <div style="text-align: center; margin-top: -30px;">
+                <p class="marathi"><strong>दर्शन वेळ:</strong> सकाळी ५:०० ते रात्री १०:००</p>
+                <p class="marathi"><strong>विशेष दिन:</strong> सोमवार, महाशिवरात्री, श्रावण सोमवार इत्यादी दिवशी विशेष कार्यक्रम</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- History Section -->
+    <section class="section" id="history">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="marathi">देवस्थान इतिहास</h2>
+                <p class="marathi">श्री येळेश्वर देवस्थानाचा ऐतिहासिक कालक्रम</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3 class="marathi">तपस्वी ऋषींची स्थापना</h3>
+                        <p class="marathi">अनेक वर्षांपूर्वी एका तपस्वी ऋषींनी येळूच्या बेटात शिवलिंग स्थापन केले. त्यावरून या देवतेला "येळेश्वर" नाव मिळाले.</p>
+                    </div>
+                    <div class="timeline-year marathi">प्राचीन काळ</div>
+                </div>
+                        
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3 class="marathi">यादवकालीन मंदिर निर्मिती</h3>
+                        <p class="marathi">हे मंदिर यादवकालीन असून, सुमारे १४व्या शतकाच्या अखेरीस बांधले गेल्याचे मानले जाते. मंदिराची रचना सभामंडप, अंतराळ आणि गर्भगृह अशा तीन भागांत आहे.</p>
+                    </div>
+                    <div class="timeline-year marathi">१४वे शतक</div>
+                </div>
+                        
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3 class="marathi">गावाची स्थापना</h3>
+                        <p class="marathi">देवतेच्या नावावरून गावाचे नाव "येळी" असे ठरले. गाव वसाहत मंदिराभोवती विकसित झाली.</p>
+                    </div>
+                    <div class="timeline-year marathi">१५वे शतक</div>
+                </div>
+                        
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3 class="marathi">मराठा कालखंड</h3>
+                        <p class="marathi">मराठा साम्राज्याच्या काळात मंदिराला स्थानिक सरदारांकडून संरक्षण मिळाले. या काळात मंदिर परिसराचा विस्तार झाला.</p>
+                    </div>
+                    <div class="timeline-year marathi">१७वे शतक</div>
+                </div>
+                        
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3 class="marathi">आधुनिक जीर्णोद्धार</h3>
+                        <p class="marathi">ग्रामस्थांनी व स्थानिक संस्थांनी या प्राचीन मंदिराचा जीर्णोद्धार केला. मूळ वास्तुशिल्प अबाधित राखत संवर्धनाचे काम पूर्ण केले.</p>
+                    </div>
+                    <div class="timeline-year marathi">२१वे शतक</div>
+                </div>
+            </div>
+            <div class="hero-buttons" style="margin-top: 30px; text-align: center;">
+                <a href="photo.html" class="btn btn-primary marathi">आणखी माहिती वाचा</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mathadhipati Section -->
+    <section class="section mathadhipati-section" id="mathadhipati">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="marathi">मठाधिपती परिचय</h2>
+                <p class="marathi">श्री येळेश्वर देवस्थानाचे मार्गदर्शक - श्री रामगिरी महाराज</p>
+            </div>
+            
+            <div class="mathadhipati-content">
+                <div class="mathadhipati-image">
+                    <img src="ramgiribaba.jpg" alt="श्री रामगिरी महाराज">
+                    <div class="mathadhipati-badge">
+                        <span class="marathi">मठाधिपती</span>
+                    </div>
+                </div>
+                
+                <div class="mathadhipati-details">
+                    <h3 class="marathi">श्री रामगिरी महाराज</h3>
+                    <div class="bio-card">
+                        <div class="bio-item">
+                            <div class="bio-icon">
+                                <i class="fas fa-hands-praying"></i>
+                            </div>
+                            <div class="bio-text">
+                                <h4 class="marathi">दीक्षा व गुरु परंपरा</h4>
+                                <p class="marathi">श्री गोल्हर बाबा यांच्या शिष्यपरंपरेतील</p>
+                            </div>
+                        </div>
+                        
+                        <div class="bio-item">
+                            <div class="bio-icon">
+                                <i class="fas fa-calendar-alt"></i>
+                            </div>
+                            <div class="bio-text">
+                                <h4 class="marathi">येळेश्वर सेवा</h4>
+                                <p class="marathi">१९९५ पासून येळेश्वर देवस्थानाचे मार्गदर्शन, मंदिर विकास व भक्तजनांचे मार्गदर्शन.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="teachings">
+                        <h4 class="marathi">महत्वाचे उपदेश</h4>
+                        <blockquote class="marathi">
+                            "शिवभक्ती हाच जीवनाचा सार्थक आहे. नित्य नियमित पूजा, साधना आणि सेवेनेच आत्मिक शांती प्राप्त होते."
+                        </blockquote>
+                    </div>
+                    
+                    <div class="contact-info-card">
+                        <h4 class="marathi">संपर्क माहिती</h4>
+                        <p class="marathi"><strong>पत्ता:</strong> श्री येळेश्वर मठ, येळी, अहिल्यानगर</p>
+                        <p class="marathi"><strong>दर्शन वेळ:</strong> सकाळी ७:०० ते दुपारी १२:००, संध्याकाळी ४:०० ते ८:००</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="message-section">
+                <div class="message-card">
+                    <div class="message-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <h3 class="marathi">महाराजांचा संदेश</h3>
+                    <p class="marathi">"येळेश्वर देवस्थान हे केवळ एक मंदिर नसून आध्यात्मिक ज्ञानाचे केंद्र आहे. प्रत्येक भक्ताने येथे येऊन केवळ दर्शनच नव्हे तर आत्मिक अनुभव घ्यावा. शिव हे सर्वांचे कल्याण करणारे आहेत, फक्त श्रद्धेने त्यांच्याकडे वळा."</p>
+                    <p class="signature marathi">- श्री रामगिरी महाराज</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities -->
+    <section class="section" id="facilities">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="marathi">देवस्थान सुविधा</h2>
+                <p class="marathi">भक्तांसाठी उपलब्ध सर्व सुविधा</p>
+            </div>
+            
+            <div class="facilities-grid">
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-hotel"></i>
+                    </div>
+                    <h3 class="marathi">धर्मशाळा</h3>
+                    <p class="marathi">शुद्ध शाकाहारी अन्न, स्वच्छ खोल्या, विनामूल्य निवास सुविधा</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-parking"></i>
+                    </div>
+                    <h3 class="marathi">पार्किंग</h3>
+                    <p class="marathi">मोठे पार्किंग एरिया, बस आणि कार साठी स्वतंत्र व्यवस्था</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-restroom"></i>
+                    </div>
+                    <h3 class="marathi">स्वच्छता केंद्र</h3>
+                    <p class="marathi">आधुनिक शौचालये, स्नानगृह आणि विश्रांती कक्ष</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section" id="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="marathi">देवस्थान गॅलरी</h2>
+                <p class="marathi">श्री येळेश्वर देवस्थानाची सौंदर्यपूर्ण छायाचित्रे</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="x1.jpg" alt="मंदिर प्रवेशद्वार">
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="x5.jpg" alt="गर्भगृह">
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="x7.jpg" alt="आरती">
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="x10.jpg" alt="मंदिर परिसर">
+                </div>
+            </div>
+            <div class="hero-buttons" style="margin-top: 30px; text-align: center;">
+                <a href="photo.html" class="btn btn-primary marathi">आणखी फोटो पहा</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="marathi">संपर्क साधा</h2>
+                <p class="marathi">देवस्थानापर्यंत पोहोचण्यासाठी मार्गदर्शन</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3 class="marathi">संपर्क माहिती</h3>
+                    
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4 class="marathi">पत्ता</h4>
+                            <p class="marathi">श्री येळेश्वर देवस्थान, येळी, <br>तालुका: पाथर्डी, जिल्हा: अहिल्यानगर - 414113</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4 class="marathi">दूरध्वनी</h4>
+                            <p class="marathi">+९१ २३२१ २३४५६७ (देवस्थान कार्यालय)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://youtube.com/@bhajankirtan3?si=RzD1Gq8XADxPx3uR" target="_blank" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="https://www.instagram.com/yeleshwarsansthanofficial?igsh=dzJoaDl4cWtueGcz" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30146.209394193047!2d75.28112491083984!3d19.183136200000007!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdb47c023728425%3A0xb28c5d4c5fc31984!2sYeleshwar%20Temple!5e0!3m2!1sen!2sin!4v1765297258730!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="copyright">
+                <p class="marathi">© २०२३ श्री येळेश्वर देवस्थान, येळी, अहिल्यानगर. सर्व हक्क राखीव.</p>
+                <p class="marathi">Design & Developed By <span style="color: #FFA500;">Sarthak Joshi.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Navigation Toggle
+        const mobileToggle = document.getElementById('mobileToggle');
+        const nav = document.getElementById('nav');
+        
+        mobileToggle.addEventListener('click', () => {
+            nav.classList.toggle('active');
+            const icon = mobileToggle.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-times');
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                nav.classList.remove('active');
+                mobileToggle.querySelector('i').classList.remove('fa-times');
+                mobileToggle.querySelector('i').classList.add('fa-bars');
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Form submission simulation
+        document.querySelectorAll('.btn-primary, .btn-success').forEach(button => {
+            if (button.textContent.includes('सबस्क्राईब') || button.textContent.includes('दान')) {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    alert('धन्यवाद! आपली विनंती प्राप्त झाली आहे. आमची टीम लवकरच आपल्याशी संपर्क साधेल.');
+                });
+            }
+        });
+    </script>
+</body>
+</html>

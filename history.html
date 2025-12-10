@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>इतिहास | श्री येळेश्वर देवस्थान, येळी</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1A5F7A;
+            --primary-dark: #144D63;
+            --primary-light: #2D829F;
+            --accent: #FFA500;
+            --accent-light: #FFB733;
+            --light: #F8F9FA;
+            --light-gray: #E9ECEF;
+            --dark: #212529;
+            --text: #343A40;
+            --text-light: #6C757D;
+            --white: #FFFFFF;
+            --success: #28A745;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            --radius: 6px;
+            --radius-lg: 10px;
+            --transition: all 0.2s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--light);
+        }
+        
+        .marathi {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+        }
+        
+        .sanskrit {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            font-style: italic;
+            color: var(--primary);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .logo-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.5rem;
+            border: 2px solid var(--accent);
+        }
+        
+        .logo-text h1 {
+            font-size: 1.2rem;
+            color: var(--primary);
+            line-height: 1.2;
+        }
+        
+        .logo-text p {
+            font-size: 0.75rem;
+            color: var(--text-light);
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            margin-right: 30px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            font-size: 0.95rem;
+            padding: 5px 0;
+        }
+        
+        .nav-links a.active {
+            color: var(--primary);
+        }
+        
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.3rem;
+            color: var(--primary);
+            cursor: pointer;
+            margin-right: -120px;
+        }
+        
+        /* Hero Section */
+        .history-hero {
+            padding-top: 120px;
+            padding-bottom: 60px;
+            background: linear-gradient(rgba(26, 95, 122, 0.9), rgba(26, 95, 122, 0.8)), url('https://images.unsplash.com/photo-1564598552156-66c36fcdc3c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            text-align: center;
+        }
+        
+        .history-hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+        
+        .history-hero p {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+        
+        /* Breadcrumb */
+        .breadcrumb {
+            background-color: var(--light-gray);
+            padding: 15px 0;
+            margin-bottom: 30px;
+        }
+        
+        .breadcrumb-content {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        
+        .breadcrumb a {
+            color: var(--primary);
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+        
+        .breadcrumb .separator {
+            color: var(--text-light);
+        }
+        
+        /* Main Content */
+        .history-content {
+            padding: 50px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .section-title h2 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent);
+        }
+        
+        /* Village History */
+        .village-history {
+            margin-bottom: 60px;
+        }
+        
+        .history-card {
+            background-color: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 30px;
+            box-shadow: var(--shadow);
+            margin-bottom: 30px;
+        }
+        
+        .history-card h3 {
+            font-size: 1.6rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .history-card h3 i {
+            color: var(--accent);
+        }
+        
+        .history-card p {
+            margin-bottom: 15px;
+            color: var(--text);
+            line-height: 1.6;
+            font-size: 1rem;
+        }
+        
+        .highlight-box {
+            background-color: rgba(26, 95, 122, 0.05);
+            border-left: 3px solid var(--accent);
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        
+        .highlight-box p {
+            font-size: 1.1rem;
+            color: var(--primary);
+            font-weight: 500;
+            margin: 0;
+        }
+        
+        /* Temple Architecture */
+        .architecture-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .arch-feature {
+            background-color: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 25px;
+            box-shadow: var(--shadow);
+        }
+        
+        .arch-icon {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        .arch-feature h4 {
+            font-size: 1.3rem;
+            color: var(--dark);
+            margin-bottom: 12px;
+        }
+        
+        /* Timeline */
+        .timeline-section {
+            background-color: var(--light-gray);
+            padding: 60px 0;
+            margin: 60px 0;
+        }
+        
+        .timeline {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .timeline:before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background-color: var(--primary);
+            transform: translateX(-50%);
+        }
+        
+        .timeline-item {
+            display: flex;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        .timeline-item:nth-child(odd) {
+            flex-direction: row-reverse;
+        }
+        
+        .timeline-content {
+            background-color: var(--white);
+            padding: 25px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow);
+            width: calc(50% - 40px);
+            position: relative;
+        }
+        
+        .timeline-year {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            z-index: 1;
+        }
+        
+        .timeline-item:nth-child(even) .timeline-year {
+            right: -60px;
+        }
+        
+        .timeline-item:nth-child(odd) .timeline-year {
+            left: -60px;
+        }
+        
+        /* Gallery */
+        .history-gallery {
+            margin-top: 60px;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        
+        .gallery-item {
+            border-radius: var(--radius);
+            overflow: hidden;
+            position: relative;
+            height: 220px;
+            box-shadow: var(--shadow);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+            color: var(--white);
+            padding: 15px;
+        }
+        
+        /* Footer */
+        .footer {
+            background-color: var(--dark);
+            color: var(--white);
+            padding: 40px 0 25px 0;
+        }
+        
+        .copyright {
+            text-align: center;
+            color: #ADB5BD;
+            font-size: 0.85rem;
+        }
+        
+        /* Back to Top */
+        .back-to-top {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 45px;
+            height: 45px;
+            background-color: var(--primary);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            text-decoration: none;
+            opacity: 0;
+            visibility: hidden;
+            z-index: 999;
+        }
+        
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .history-hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .history-hero p {
+                font-size: 1rem;
+            }
+            
+            .timeline:before {
+                left: 30px;
+            }
+            
+            .timeline-item {
+                flex-direction: row !important;
+            }
+            
+            .timeline-content {
+                width: calc(100% - 70px);
+                margin-left: 70px;
+            }
+            
+            .timeline-year {
+                left: 0 !important;
+                right: auto !important;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .mobile-toggle {
+                display: block;
+            }
+            
+            .nav-links {
+                position: fixed;
+                top: 65px;
+                left: 0;
+                width: 100%;
+                background-color: var(--white);
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 20px;
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+                transform: translateY(-100%);
+                opacity: 0;
+                visibility: hidden;
+                z-index: 999;
+                gap: 0;
+                margin-right: 0px;
+            }
+            
+            .nav-links.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+            
+            .nav-links li {
+                width: 100%;
+                border-bottom: 1px solid #EEE;
+            }
+            
+            .nav-links li:last-child {
+                border-bottom: none;
+            }
+            
+            .nav-links a {
+                display: block;
+                padding: 12px 0;
+                font-size: 1rem;
+            }
+            
+            .history-hero {
+                padding-top: 110px;
+                padding-bottom: 50px;
+            }
+            
+            .history-hero h1 {
+                font-size: 2rem;
+            }
+            
+            .history-card {
+                padding: 25px;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .history-hero {
+                padding-top: 100px;
+                padding-bottom: 40px;
+            }
+            
+            .history-hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .history-hero p {
+                font-size: 0.95rem;
+            }
+            
+            .history-content {
+                padding: 40px 0;
+            }
+            
+            .section-title h2 {
+                font-size: 1.6rem;
+            }
+            
+            .history-card {
+                padding: 20px;
+            }
+            
+            .timeline-content {
+                padding: 20px 15px;
+                margin-left: 86px;
+                width: calc(100% - 50px);
+            }
+            
+            .timeline-year {
+                padding: 6px 12px;
+                font-size: 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-om"></i>
+                </div>
+                <div class="logo-text">
+                    <h1 class="marathi">श्री येळेश्वर देवस्थान</h1>
+                    <p class="marathi">येळी, अहिल्यानगर</p>
+                </div>
+            </div>
+            
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" class="marathi">मुख्यपृष्ठ</a></li>
+                    <li><a href="history.html" class="marathi">इतिहास</a></li>
+                    <li><a href="photo.html" class="marathi">फोटो गॅलरी</a></li>
+                    <li><a href="kirtal.html" class="marathi">कीर्तन</a></li>
+                    <li><a href="contact.html" class="marathi">संपर्क</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="history-hero">
+        <div class="container">
+            <h1 class="marathi">येळी गाव आणि येळेश्वर देवस्थानाचा इतिहास</h1>
+            <p class="marathi">अहमदनगर जिल्ह्यातील पाथर्डी तालुक्यातील या ऐतिहासिक गावाचा संपूर्ण वैशिष्ट्यपूर्ण इतिहास</p>
+        </div>
+    </section>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container breadcrumb-content">
+            <a href="index.html" class="marathi">मुख्यपृष्ठ</a>
+            <span class="separator">/</span>
+            <span class="marathi">इतिहास</span>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="history-content">
+        <div class="container">
+            <!-- Village History -->
+            <section class="village-history">
+                <div class="section-title">
+                    <h2 class="marathi">येळी गावाचा इतिहास</h2>
+                    <p class="marathi">शिक्षकांचे गाव म्हणून ओळखल्या जाणाऱ्या या गावाची ऐतिहासिक माहिती</p>
+                </div>
+                
+                <div class="history-card">
+                    <h3 class="marathi"><i class="fas fa-map-marker-alt"></i> भौगोलिक स्थान</h3>
+                    <p class="marathi">अहमदनगर जिल्ह्यातील पाथर्डी तालुक्यात, नगर–बीड महामार्गापासून सुमारे २० किलोमीटर अंतरावर वसलेले येळी हे एक लहान पण वैशिष्ट्यपूर्ण गाव आहे. गावाची लोकसंख्या सुमारे ५००० असून गावाची ओळख "शिक्षकांचे गाव" म्हणून प्रसिद्ध आहे.</p>
+                    
+                    <div class="highlight-box">
+                        <p class="marathi">"जवळपास प्रत्येक घरात किमान एक शिक्षक असल्याने केवळ अहमदनगर जिल्ह्यातच नव्हे तर राज्यभरातील विविध शैक्षणिक संस्थांमध्ये येथील लोक अध्यापन कार्यरत आहेत."</p>
+                    </div>
+                    
+                    <p class="marathi">गावाचे प्रमुख आकर्षण म्हणजे येळेश्वर मंदिर, जे येथील ग्रामदैवत आहे. अनेक वर्षांपूर्वी एका तपस्वी ऋषींनी येळूच्या बेटात शिवलिंग स्थापन केले. त्यावरून या देवतेला "येळेश्वर" नाव मिळाले व त्यापासूनच गावाचे नाव "येळी" असे ठरले.</p>
+                    
+                    <p class="marathi">अलीकडेच ग्रामस्थांनी व स्थानिक संस्थांनी या प्राचीन मंदिराचा जीर्णोद्धार केला असून, मूळ वास्तुशिल्प व अभियांत्रिकी रचना अबाधित राखत संवर्धनाचे काम उत्तम रीतीने पूर्ण करण्यात आले आहे.</p>
+                </div>
+            </section>
+            
+            <!-- Temple History -->
+            <section class="temple-history">
+                <div class="section-title">
+                    <h2 class="marathi">येळेश्वर मंदिराचा इतिहास</h2>
+                    <p class="marathi">यादवकालीन वास्तुकलेचे उत्कृष्ट उदाहरण</p>
+                </div>
+                
+                <div class="history-card">
+                    <h3 class="marathi"><i class="fas fa-history"></i> ऐतिहासिक पार्श्वभूमी</h3>
+                    <p class="marathi">हे मंदिर यादवकालीन असून, सुमारे १४व्या शतकाच्या अखेरीस बांधले गेल्याचे मानले जाते. पूर्वाभिमुख असलेल्या या मंदिराची रचना सभामंडप, अंतराळ आणि गर्भगृह अशा तीन मुख्य भागांत विभागली गेली आहे.</p>
+                    
+                    <p class="marathi">मंदिरासमोरील नवी नंदीमूर्ती काळ्या पाषाणात कोरलेली असून अत्यंत सुबक व कलात्मक आहे. मंदिराच्या बाह्य भिंतींवर चामुंडा, नटराज शिव व भैरव यांची शिल्पे कोरण्यात आली आहेत.</p>
+                </div>
+                
+                <!-- Architecture Features -->
+                <div class="architecture-grid">
+                    <div class="arch-feature">
+                        <div class="arch-icon">
+                            <i class="fas fa-columns"></i>
+                        </div>
+                        <h4 class="marathi">सभामंडप</h4>
+                        <p class="marathi">सभामंडप चार मजबूत स्तंभांवर उभारलेला आहे. दोन स्तंभांवर वाद्य वाजवणारे गंधर्व दिसतात, तर उर्वरित दोन स्तंभांवर उलटा नाग कोरलेला आहे. या स्तंभांच्या पायथ्याशी महिषासुरमर्दिनी व मातृकांचेही शिल्प स्थान आहे.</p>
+                    </div>
+                    
+                    <div class="arch-feature">
+                        <div class="arch-icon">
+                            <i class="fas fa-door-open"></i>
+                        </div>
+                        <h4 class="marathi">गर्भगृह द्वार</h4>
+                        <p class="marathi">गर्भगृहाची द्वारशाखा विविध सुंदर कोरीव कामाने सजवलेली असून त्यावर गंगा, यमुना, द्वारपाल व द्वारशक्तिका यांचे शिल्पांकन केलेले दिसते. द्वारशाखेच्या ललाटबिंबावर गणपतीची प्रतिमा कोरली असून उत्तरंगावर नवग्रहांचे प्रतीक म्हणून नऊ मुखवटे स्थान पावले आहेत.</p>
+                    </div>
+                    
+                    <div class="arch-feature">
+                        <div class="arch-icon">
+                            <i class="fas fa-place-of-worship"></i>
+                        </div>
+                        <h4 class="marathi">गर्भगृह</h4>
+                        <p class="marathi">गर्भगृह चौकोनी असून मध्यभागी शिवलिंग स्थापित आहे. मंदिराच्या आवारात विष्णूची एक सुबक मूर्ती उभी आहे, जी विष्णूच्या चोवीस व्यूहांपैकी 'केशव' रूपाचे प्रतिनिधित्व करते. याशिवाय गणपती, श्री संत भगवान बाबा व श्री संत वामनभाऊ यांच्या मूर्तीही परिसरात आहेत.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Timeline Section -->
+            <section class="timeline-section">
+                <div class="container">
+                    <div class="section-title">
+                        <h2 class="marathi">ऐतिहासिक कालक्रम</h2>
+                        <p class="marathi">येळी गाव व येळेश्वर मंदिराचा कालक्रमानुसार इतिहास</p>
+                    </div>
+                    
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <h3 class="marathi">तपस्वी ऋषींची स्थापना</h3>
+                                <p class="marathi">अनेक वर्षांपूर्वी एका तपस्वी ऋषींनी येळूच्या बेटात शिवलिंग स्थापन केले. त्यावरून या देवतेला "येळेश्वर" नाव मिळाले.</p>
+                            </div>
+                            <div class="timeline-year marathi">प्राचीन काळ</div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <h3 class="marathi">यादवकालीन मंदिर निर्मिती</h3>
+                                <p class="marathi">हे मंदिर यादवकालीन असून, सुमारे १४व्या शतकाच्या अखेरीस बांधले गेल्याचे मानले जाते. मंदिराची रचना सभामंडप, अंतराळ आणि गर्भगृह अशा तीन भागांत आहे.</p>
+                            </div>
+                            <div class="timeline-year marathi">१४वे शतक</div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <h3 class="marathi">गावाची स्थापना</h3>
+                                <p class="marathi">देवतेच्या नावावरून गावाचे नाव "येळी" असे ठरले. गाव वसाहत मंदिराभोवती विकसित झाली.</p>
+                            </div>
+                            <div class="timeline-year marathi">१५वे शतक</div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <h3 class="marathi">मराठा कालखंड</h3>
+                                <p class="marathi">मराठा साम्राज्याच्या काळात मंदिराला स्थानिक सरदारांकडून संरक्षण मिळाले. या काळात मंदिर परिसराचा विस्तार झाला.</p>
+                            </div>
+                            <div class="timeline-year marathi">१७वे शतक</div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <h3 class="marathi">आधुनिक जीर्णोद्धार</h3>
+                                <p class="marathi">ग्रामस्थांनी व स्थानिक संस्थांनी या प्राचीन मंदिराचा जीर्णोद्धार केला. मूळ वास्तुशिल्प अबाधित राखत संवर्धनाचे काम पूर्ण केले.</p>
+                            </div>
+                            <div class="timeline-year marathi">२१वे शतक</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Renuka Temple -->
+            <section class="renuka-temple">
+                <div class="section-title">
+                    <h2 class="marathi">श्री रेणुका माता मंदिर</h2>
+                    <p class="marathi">गावाची कुलदेवता</p>
+                </div>
+                
+                <div class="history-card">
+                    <h3 class="marathi"><i class="fas fa-female"></i> रेणुका मातेचे मंदिर</h3>
+                    <p class="marathi">गावाच्या ईशान्येकडील टेकडीवर श्री रेणुका मातेचे मंदिर स्थित आहे, जी गावाची कुलदेवता मानली जाते. मंदिरासमोर भव्य दीपमाळ असून गर्भगृहात देवीची स्वयंभू (स्वतः उगम पावलेली) तांदळाची मूर्ती आहे.</p>
+                    
+                    <p class="marathi">हनुमान जयंतीनंतर येणाऱ्या पहिल्या सोमवारी येळेश्वराचा उत्सव तर शारदीय नवरात्रादरम्यान श्री रेणुका मातेचा उत्सव मोठ्या भक्तिभावाने व भव्यतेने साजरा केला जातो. यावेळी गावातील तसेच पंचक्रोशीतील हजारो भाविक उपस्थिती लाभतात.</p>
+                    
+                    <div class="highlight-box">
+                        <p class="marathi">"येळेश्वर व रेणुका देवीची मंदिरे हा गावाचा सांस्कृतिक व ऐतिहासिक ठेवा असून गावकऱ्यांनी तो अत्यंत काळजीपूर्वक जपला आहे."</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="copyright">
+                <p class="marathi">© २०२३ श्री येळेश्वर देवस्थान, येळी, अहिल्यानगर. सर्व हक्क राखीव.</p>
+                <p class="marathi">Design & Developed By <span style="color: #FFA500;">Sarthak Joshi.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <script>
+        // Mobile Navigation Toggle
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navLinks = document.getElementById('navLinks');
+        
+        mobileToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            const icon = mobileToggle.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-times');
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                mobileToggle.querySelector('i').classList.remove('fa-times');
+                mobileToggle.querySelector('i').classList.add('fa-bars');
+            });
+        });
+        
+        // Back to Top Button
+        const backToTop = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+        
+        backToTop.addEventListener('click', (e) => {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+</html>
